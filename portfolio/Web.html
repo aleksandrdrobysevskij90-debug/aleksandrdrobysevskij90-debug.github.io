@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI/UX Designer</title>
+
+    <!-- Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="Web_style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="burger" id="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html#hero">Главная</a></li>
+            <li><a href="index.html#about">Обо мне</a></li>
+            <li><a href="index.html#services">Услуги</a></li>
+            <li><a href="index.html#portfolio">Портфолио</a></li>
+        </ul>
+    </nav>
+
+    <section class="service-page">
+        <div class="service-container">
+
+            <h1 class="service-title">Web-разработка</h1>
+            <p class="service-subtitle">Разработка многостраничного сайта</p>
+
+            <div class="service-content">
+
+                <div class="service-block">
+                    <h3>Описание услуги:</h3>
+                    <p>
+                        Многостраничный сайт — это веб-проект с несколькими связанными страницами, предназначенный для
+                        структурированной подачи информации о компании, услугах или продукте. 
+                    </p>
+                    <p>
+                        Разработка
+                        многостраничного сайта включает проектирование структуры, проработку пользовательских сценариев
+                        и создание дизайна с учётом удобства использования и адаптации под разные устройства.
+                    </p>
+                </div>
+
+                <div class="service-block">
+                    <h3>Что входит в услугу:</h3>
+                    <ul>
+                        <li>Анализ ниши и целевой аудитории</li>
+                        <li>Проработка структуры и логики страницы</li>
+                        <li>UI/UX-дизайн (Figma)</li>
+                        <li>Адаптация под мобильные устройства</li>
+                        <li>Подготовка дизайна для верстки</li>
+                        <li>До 2 раундов правок</li>
+                    </ul>
+                </div>
+
+                <div class="service-meta">
+                    <div class="meta-item">
+                        <h3>Сроки:</h3>
+                        <p>14–30 дней</p>
+                    </div>
+
+                    <div class="meta-price">
+                        <h3>Цена:</h3>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="service-price">
+            <p class="price-main">От 700 BYN</p>
+            <p class="price-note">
+                *Итоговая цена зависит от количества страниц, сложности интерфейса и функционала.
+            </p>
+        </div>
+    </section>
+
+    <footer class="footer">
+  <div class="footer-nav">
+    <ul class="footer-menu">
+      <li><a href="index.html#hero">Главная</a></li>
+      <li><a href="index.html#about">Обо мне</a></li>
+      <li><a href="index.html#services">Услуги</a></li>
+      <li><a href="index.html#portfolio">Портфолио</a></li>
+    </ul>
+  </div>
+
+        <div class="footer-bottom">
+            © 2025 Все права защищены.
+        </div>
+    </footer>
+
+    <div class="mobile-actions">
+        <a href="https://t.me/webmy_dev" class="mobile-btn">
+            <img src="telegram.png" alt="Telegram">
+        </a>
+        <a href="https://mail.google.com/mail/?view=cm&to=aleksandrdrobysevskij90@gmail.com" class="mobile-btn">
+            <img src="email.png" alt="Email">
+        </a>
+    </div>
+
+    <script>
+        const burger = document.getElementById('burger');
+        const navMenu = document.getElementById('navMenu');
+
+        burger.addEventListener('click', () => {
+            burger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+    </script>
+
+
+
+</body>
+
+</html>

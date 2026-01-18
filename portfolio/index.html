@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UI/UX Designer</title>
+
+  <!-- Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+  <div class="burger" id="burger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="#hero">Главная</a></li>
+    <li><a href="#about">Обо мне</a></li>
+    <li><a href="#services">Услуги</a></li>
+    <li><a href="#portfolio">Портфолио</a></li>
+  </ul>
+</nav>
+
+
+
+
+<!-- 1 страница -->
+<header class="hero" id="hero">
+  <div class="hero-content">
+    <p class="hero-greeting">Привет, я</p>
+    <h1 class="hero-name">Александр Дробышевский</h1>
+    <h2 class="hero-title">UI/UX designer</h2>
+  <div class="hero-socials">
+  <a href="https://mail.google.com/mail/?view=cm&to=aleksandrdrobysevskij90@gmail.com" aria-label="Email">
+    <img src="email.png" width="25px"
+    alt="Email">
+  </a>
+  <a href="https://t.me/webmy_dev" aria-label="Telegram">
+   <img src="telegram.png" width="25px" 
+   alt="Telegram">
+  </a>
+</div>
+
+    <div class="hero-actions">
+      <a href="Link.html" class="btn-contact">Связаться</a>
+    </div>
+  </div>
+
+  <div class="hero-image">
+    <img src="1.png" alt="">
+  </div>
+</header>
+
+
+
+
+
+
+
+    <!-- Обо мне -->
+   <section class="about" id="about">
+  <div class="about__inner">
+    <div class="about__image">
+      <img src="22.jpg" alt="Веб-дизайнер за работой">
+    </div>
+   
+    <div class="about__content">
+      <h2 class="about__title">Обо мне</h2>
+      <p class="about__text">
+        Я — веб-дизайнер и разработчик сайтов, специализируюсь на UI/UX-дизайне.</p>
+       <p class="about__text"> Создаю современные, понятные и визуально аккуратные сайты,
+        ориентированные на удобство для пользователя и повышение узнаваемости
+        бизнеса.
+      </p>
+      <p class="about__text">
+        Работаю с вниманием к деталям, удобству интерфейса и актуальным трендам,
+        чтобы каждый проект выглядел профессионально и вызывал доверие у клиентов.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<!-- УСЛУГИ -->
+<section class="services" id="services">
+  <h2 class="services__title">Услуги</h2>
+
+  <div class="services__grid">
+    <div class="service-card"><div class="service-card__image">
+      <img src="3.jpg" 
+      alt="UI/UX design"></div>
+      <h3>UI/UX design</h3>
+      
+      <p>Разработка структуры и дизайна сайта</p>
+      <a href="UI.html" class="btn btn--cyan">Подробнее</a>
+    </div>
+
+    <div class="service-card"> 
+      <div class="service-card__image">
+      <img src="4.jpg" 
+      alt="Лендинг">
+    </div>
+      <h3>Лендинг</h3>
+      
+      <p>Разработка одностраничного сайта</p>
+      <a href="Landing.html" class="btn btn--purple">Подробнее</a>
+    </div>
+
+    <div class="service-card"><div class="service-card__image">
+      <img src="5.jpg" 
+      alt="Web-разработка">
+    </div>
+      <h3>Web-разработка</h3>
+      
+      <p>Разработка многостраничного сайта</p>
+      <a href="Web.html" class="btn btn--pink">Подробнее</a>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<!-- ПОРТФОЛИО -->
+<section class="portfolio" id="portfolio" >
+  <h2 class="portfolio__title">Портфолио</h2>
+
+  <div class="portfolio__grid">
+  <div class="portfolio-item portfolio-item--beige">
+    <div class="portfolio-media">
+      <img src="6.jpg" alt="">
+      <p class="portfolio-item__title">
+        Сайт для кофейни Coffee Corner
+      </p>
+    </div>
+  </div>
+
+  <div class="portfolio-item portfolio-item--pink">
+    <div class="portfolio-media">
+      <img src="7.jpg" alt="">
+      <p class="portfolio-item__title">
+        Сайт для салона красоты Cherry Blossom
+      </p>
+    </div>
+  </div>
+</div>
+</section>
+
+
+<footer class="footer">
+  <div class="footer-nav">
+    <ul class="footer-menu">
+      <li><a href="#hero">Главная</a></li>
+      <li><a href="#about">Обо мне</a></li>
+      <li><a href="#services">Услуги</a></li>
+      <li><a href="#portfolio">Портфолио</a></li>
+    </ul>
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 Все права защищены.
+  </div>
+</footer>
+
+
+<div class="mobile-actions">
+  <a href="https://t.me/webmy_dev" class="mobile-btn">
+    <img src="telegram.png" alt="Telegram">
+  </a>
+  <a href="https://mail.google.com/mail/?view=cm&to=aleksandrdrobysevskij90@gmail.com" class="mobile-btn">
+    <img src="email.png" alt="Email">
+  </a>
+</div>
+
+<script>
+  const burger = document.getElementById('burger');
+  const navMenu = document.getElementById('navMenu');
+
+  burger.addEventListener('click', () => {
+    burger.classList.toggle('active');
+    navMenu.classList.toggle('active');
+  });
+</script>
+
+
+
+</body>
+</html>
